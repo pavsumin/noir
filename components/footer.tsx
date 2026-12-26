@@ -50,6 +50,12 @@ export function Footer() {
             <p className="text-foreground/20 text-xs mt-1">
               Crafted with passion in Grasse, France
             </p>
+            <a
+              href="https://pavelsumin.com"
+              className="inline-block text-muted-foreground text-xs mt-2 underline underline-offset-4 decoration-current/40 hover:text-gold focus-visible:text-gold focus-visible:outline-2 focus-visible:outline-offset-4 transition-colors"
+            >
+              Built by Pavel Sumin
+            </a>
           </motion.div>
         </div>
       </div>
