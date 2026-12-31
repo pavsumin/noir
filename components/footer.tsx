@@ -45,7 +45,7 @@ export function Footer() {
             className="text-center md:text-right"
           >
             <p className="text-foreground/30 text-xs tracking-[0.1em]">
-              &copy; {new Date().getFullYear()} NOIR. All rights reserved.
+              &copy; 2027 NOIR. All rights reserved.
             </p>
             <p className="text-foreground/20 text-xs mt-1">
               Crafted with passion in Grasse, France
